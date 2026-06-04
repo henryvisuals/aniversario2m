@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Celebrando 2 meses juntos. Una página especial creada con amor para ti, mi amor Juanita." />
+  <title>❤️ Feliz Aniversario Mi Amor ❤️</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Preconnect Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       CANVAS DE PARTÍCULAS BRILLANTES (FONDO)
+  ═══════════════════════════════════════════ -->
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- ═══════════════════════════════════════════
+       CORAZONES FLOTANTES (FONDO)
+  ═══════════════════════════════════════════ -->
+  <div id="floating-hearts" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════════
+       LLUVIA DE CORAZONES (SECCIÓN FINAL)
+  ═══════════════════════════════════════════ -->
+  <div id="heart-rain" class="heart-rain" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════════
+       NAVEGACIÓN DE PUNTOS LATERAL
+  ═══════════════════════════════════════════ -->
+  <nav id="nav-dots" class="nav-dots" aria-label="Navegación por secciones"></nav>
+
+  <!-- ════════════════════════════════════════════════════════
+       SECCIÓN 1 — HERO / BIENVENIDA
+  ════════════════════════════════════════════════════════ -->
+  <section id="hero">
+
+    <div class="hero-badge">✦ 04 de Abril de 2026 ✦</div>
+
+    <h1 class="hero-title">❤️ Feliz Aniversario<br>Mi Amor ❤️</h1>
+
+    <div class="hero-line"></div>
+
+    <p class="hero-meses script-font">Ya son 2 meses contigo</p>
+
+    <p class="hero-quote">
+      "Dos meses parecen poco para el mundo, pero para mí han sido suficientes
+      para descubrir a una persona increíble que ilumina mis días."
+    </p>
+
+    <div class="hero-btn-wrap">
+      <a href="#galeria" id="btn-abrir" class="btn-principal" aria-label="Ver nuestra historia">
+        <span>💌</span> Abrir nuestra historia
+      </a>
+    </div>
+
+    <!-- Indicador scroll -->
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span>↓</span>
+      <span style="font-size:0.7rem;letter-spacing:3px;">DESLIZA</span>
+    </div>
+
+  </section>
+
+  <div class="section-sep"></div>
+
+  <!-- ════════════════════════════════════════════════════════
+       SECCIÓN 2 — GALERÍA DE FOTOS
+  ════════════════════════════════════════════════════════ -->
+  <section id="galeria">
+
+    <div class="section-divider reveal">
+      <span>❤</span>
+    </div>
+    <h2 class="section-title reveal">Nuestros recuerdos ❤️</h2>
+    <p class="section-subtitle reveal">
+      "Cada fotografía guarda un momento que jamás quiero olvidar."
+    </p>
+
+    <!-- Carrusel -->
+    <div class="gallery-wrapper reveal">
+
+      <!-- Botones navegación -->
+      <button id="gallery-prev" class="gallery-btn" aria-label="Foto anterior">&#8249;</button>
+      <button id="gallery-next" class="gallery-btn" aria-label="Foto siguiente">&#8250;</button>
+
+      <!-- Contador -->
+      <div id="gallery-counter" class="gallery-counter" aria-live="polite">1 / 5</div>
+
+      <!-- Track de slides -->
+      <div id="gallery-track" class="gallery-track" role="list" aria-label="Galería de fotos">
+
+        <div class="gallery-slide" role="listitem">
+          <img src="fotos/foto1.jpg" alt="Nuestra foto 1 — un momento especial juntos" loading="eager" />
+          <div class="gallery-overlay"></div>
+        </div>
+
+        <div class="gallery-slide" role="listitem">
+          <img src="fotos/foto2.jpg" alt="Nuestra foto 2 — momentos que atesoro" loading="lazy" />
+          <div class="gallery-overlay"></div>
+        </div>
+
+        <div class="gallery-slide" role="listitem">
+          <img src="fotos/foto3.jpg" alt="Nuestra foto 3 — recuerdos inolvidables" loading="lazy" />
+          <div class="gallery-overlay"></div>
+        </div>
+
+        <div class="gallery-slide" role="listitem">
+          <img src="fotos/foto4.jpg" alt="Nuestra foto 4 — juntos y felices" loading="lazy" />
+          <div class="gallery-overlay"></div>
+        </div>
+
+        <div class="gallery-slide" role="listitem">
+          <img src="fotos/foto5.jpg" alt="Nuestra foto 5 — amor y complicidad" loading="lazy" />
+          <div class="gallery-overlay"></div>
+        </div>
+
+      </div><!-- /gallery-track -->
+    </div><!-- /gallery-wrapper -->
+
+    <!-- Dots de navegación -->
+    <div id="gallery-dots" class="gallery-dots" role="tablist" aria-label="Seleccionar foto"></div>
+
+  </section>
+
+  <div class="section-sep"></div>
+
+  <!-- ════════════════════════════════════════════════════════
+       SECCIÓN 3 — NUESTRA HISTORIA (TIMELINE)
+  ════════════════════════════════════════════════════════ -->
+  <section id="historia">
+
+    <div class="section-divider reveal"><span>✦</span></div>
+    <h2 class="section-title reveal">Nuestra Historia</h2>
+    <p class="section-subtitle reveal">
+      "Desde que llegaste a mi vida, cada día tiene más sentido. Cada conversación,
+      cada risa y cada momento compartido se han convertido en recuerdos que guardo
+      con mucho cariño."
+    </p>
+
+    <div class="timeline">
+
+      <!-- Item 1 -->
+      <article class="timeline-item">
+        <div class="timeline-dot" aria-hidden="true"></div>
+        <div class="timeline-content">
+          <div class="timeline-icon">🌸</div>
+          <span class="timeline-date">04 de Abril de 2026</span>
+          <h3>El comienzo de todo</h3>
+          <p>El día en que decidimos empezar esta bonita historia juntos. Un día que cambió todo para siempre.</p>
+        </div>
+      </article>
+
+      <!-- Item 2 -->
+      <article class="timeline-item">
+        <div class="timeline-dot" aria-hidden="true"></div>
+        <div class="timeline-content">
+          <div class="timeline-icon">💬</div>
+          <span class="timeline-date">Nuestras primeras conversaciones</span>
+          <h3>Conociéndonos</h3>
+          <p>Cada mensaje, cada risa y cada momento compartido fue tejiendo algo muy especial entre nosotros.</p>
+        </div>
+      </article>
+
+      <!-- Item 3 -->
+      <article class="timeline-item">
+        <div class="timeline-dot" aria-hidden="true"></div>
+        <div class="timeline-content">
+          <div class="timeline-icon">🌙</div>
+          <span class="timeline-date">Noches especiales</span>
+          <h3>Momentos que guardo</h3>
+          <p>Esos momentos juntos bajo las estrellas, en el parque, construyendo recuerdos que jamás olvidaré.</p>
+        </div>
+      </article>
+
+      <!-- Item 4 -->
+      <article class="timeline-item">
+        <div class="timeline-dot" aria-hidden="true"></div>
+        <div class="timeline-content">
+          <div class="timeline-icon">💕</div>
+          <span class="timeline-date">Cada día contigo</span>
+          <h3>Crecer juntos</h3>
+          <p>Me inspiras a ser mejor persona cada día. Tu compañía hace que todo valga más la pena.</p>
+        </div>
+      </article>
+
+      <!-- Item 5 -->
+      <article class="timeline-item">
+        <div class="timeline-dot" aria-hidden="true"></div>
+        <div class="timeline-content">
+          <div class="timeline-icon">❤️</div>
+          <span class="timeline-date">04 de Junio de 2026</span>
+          <h3>¡2 meses juntos!</h3>
+          <p>Hoy celebramos dos meses de amor, risas y momentos hermosos. ¡Y esto apenas empieza!</p>
+        </div>
+      </article>
+
+    </div><!-- /timeline -->
+
+  </section>
+
+  <div class="section-sep"></div>
+
+  <!-- ════════════════════════════════════════════════════════
+       SECCIÓN 4 — CARTA DE AMOR
+  ════════════════════════════════════════════════════════ -->
+  <section id="carta">
+
+    <div class="section-divider reveal"><span>💌</span></div>
+    <h2 class="section-title reveal">Una carta para ti mi amor Juanita</h2>
+    <p class="section-subtitle reveal">
+      "Porque algunas cosas merecen ser dichas con el corazón abierto."
+    </p>
+
+    <!-- Sobre animado decorativo -->
+    <div class="envelope-container reveal" aria-hidden="true">
+      <div class="envelope">
+        <div class="envelope-body">
+          <div class="envelope-flap"></div>
+          <div class="envelope-bottom"></div>
+          <div class="envelope-left"></div>
+          <div class="envelope-right"></div>
+          <div class="envelope-heart">❤️</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- La carta -->
+    <div class="love-letter glass-dark" role="article" aria-label="Carta de amor">
+
+      <div class="letter-ornament">✦ ✦ ✦</div>
+
+      <h3 class="letter-header script-font">Mi carta para ti</h3>
+
+      <div class="letter-ornament">— ♥ —</div>
+
+      <span class="letter-salutation">Mi amorr,</span>
+
+      <div class="letter-body">
+        <p>
+          Hoy celebramos dos meses juntos y quiero aprovechar este momento para
+          recordarte cuánto significas para mí.
+        </p>
+        <p>
+          Gracias por cada sonrisa que me regalas, por tu paciencia, por tu cariño
+          y por acompañarme incluso en los días difíciles.
+        </p>
+        <p>
+          Desde que llegaste a mi vida, muchas cosas cambiaron para mejor. Me haces
+          sentir feliz, me das tranquilidad y me inspiras a ser una mejor persona
+          cada día.
+        </p>
+        <p>
+          Admiro tu forma de ser, tu manera de ver la vida y todos esos pequeños
+          detalles que te hacen única.
+        </p>
+        <p>
+          Quiero que sepas que valoro cada instante contigo, cada conversación, cada
+          broma y cada recuerdo que hemos construido juntos.
+        </p>
+        <p>
+          Tal vez no siempre soy el mejor novio. A veces me equivoco, a veces no
+          encuentro las palabras correctas o no actúo de la manera perfecta.
+        </p>
+        <p class="highlight">
+          Pero hay algo que nunca cambia:<br>
+          <strong>Te amo con todo mi corazón.</strong>
+        </p>
+        <p>
+          Te amo más de lo que puedo expresar con palabras y cada día mi cariño
+          por ti sigue creciendo.
+        </p>
+        <p>
+          Gracias por estos hermosos dos meses. Espero seguir construyendo recuerdos,
+          sueños y momentos inolvidables contigo.
+        </p>
+        <p class="highlight" style="text-align:center; font-size:1.15rem;">
+          Feliz aniversario, mi amor.
+        </p>
+      </div>
+
+      <div class="letter-ornament" style="margin-top: 20px;">❤️ Te amo infinitamente ❤️</div>
+
+      <div class="letter-signature script-font">
+        Siempre tuyo 💕
+      </div>
+
+    </div><!-- /love-letter -->
+
+  </section>
+
+  <div class="section-sep"></div>
+
+  <!-- ════════════════════════════════════════════════════════
+       SECCIÓN 5 — RAZONES POR LAS QUE TE AMO
+  ════════════════════════════════════════════════════════ -->
+  <section id="razones">
+
+    <div class="section-divider reveal"><span>✨</span></div>
+    <h2 class="section-title reveal">Razones por las que te amo</h2>
+    <p class="section-subtitle reveal">
+      "Hay mil razones, pero aquí van las más especiales."
+    </p>
+
+    <div class="reasons-grid">
+
+      <article class="reason-card">
+        <span class="reason-icon" aria-hidden="true">❤️</span>
+        <p class="reason-text">Tu sonrisa</p>
+      </article>
+
+      <article class="reason-card">
+        <span class="reason-icon" aria-hidden="true">💫</span>
+        <p class="reason-text">Tu forma de ser</p>
+      </article>
+
+      <article class="reason-card">
+        <span class="reason-icon" aria-hidden="true">🤗</span>
+        <p class="reason-text">Tu cariño</p>
+      </article>
+
+      <article class="reason-card">
+        <span class="reason-icon" aria-hidden="true">🕊️</span>
+        <p class="reason-text">Tu paciencia</p>
+      </article>
+
+      <article class="reason-card">
+        <span class="reason-icon" aria-hidden="true">🌹</span>
+        <p class="reason-text">Tu compañía</p>
+      </article>
+
+      <article class="reason-card">
+        <span class="reason-icon" aria-hidden="true">☀️</span>
+        <p class="reason-text">Tu manera de hacer mis días mejores</p>
+      </article>
+
+      <article class="reason-card">
+        <span class="reason-icon" aria-hidden="true">💖</span>
+        <p class="reason-text">Todo lo que eres</p>
+      </article>
+
+    </div><!-- /reasons-grid -->
+
+  </section>
+
+  <div class="section-sep"></div>
+
+  <!-- ════════════════════════════════════════════════════════
+       SECCIÓN 6 — CONTADOR DE TIEMPO
+  ════════════════════════════════════════════════════════ -->
+  <section id="contador">
+
+    <div class="section-divider reveal"><span>⏳</span></div>
+    <h2 class="section-title reveal">Tiempo juntos</h2>
+    <p class="section-subtitle reveal">
+      "Cada segundo a tu lado es un regalo que atesoro."
+    </p>
+
+    <p class="counter-intro reveal script-font">
+      Llevamos juntos...
+    </p>
+
+    <div class="counter-wrapper reveal">
+
+      <div class="counter-block">
+        <span id="cnt-meses" class="counter-number" aria-live="polite">00</span>
+        <span class="counter-label">Meses</span>
+      </div>
+
+      <div class="counter-block">
+        <span id="cnt-dias" class="counter-number" aria-live="polite">00</span>
+        <span class="counter-label">Días</span>
+      </div>
+
+      <div class="counter-block">
+        <span id="cnt-horas" class="counter-number" aria-live="polite">00</span>
+        <span class="counter-label">Horas</span>
+      </div>
+
+      <div class="counter-block">
+        <span id="cnt-minutos" class="counter-number" aria-live="polite">00</span>
+        <span class="counter-label">Minutos</span>
+      </div>
+
+      <div class="counter-block">
+        <span id="cnt-segundos" class="counter-number" aria-live="polite">00</span>
+        <span class="counter-label">Segundos</span>
+      </div>
+
+    </div><!-- /counter-wrapper -->
+
+    <p class="counter-date-info reveal">
+      Desde el 04 de Abril de 2026 ❤️
+    </p>
+
+  </section>
+
+  <div class="section-sep"></div>
+
+  <!-- ════════════════════════════════════════════════════════
+       SECCIÓN 7 — MENSAJE FINAL
+  ════════════════════════════════════════════════════════ -->
+  <section id="final">
+    <div class="final-bg" aria-hidden="true"></div>
+
+    <div class="section-divider reveal"><span>❤️</span></div>
+
+    <h2 class="final-title reveal">
+      Gracias por estos<br>2 meses ❤️
+    </h2>
+
+    <p class="final-quote reveal">
+      "Si estos dos meses han sido tan hermosos, no puedo imaginar todo lo
+      maravilloso que nos espera más adelante."
+    </p>
+
+    <div class="final-signature reveal script-font">
+      ❤️ Te amo infinitamente, Juanita ❤️
+    </div>
+
+  </section>
+
+  <!-- Pie de página -->
+  <footer class="footer-ornament" aria-label="Pie de página">
+    ✦ &nbsp; Hecho con todo mi amor &nbsp; ✦ &nbsp; 04 · 04 · 2026 &nbsp; ✦
+  </footer>
+
+  <!-- ════════════════════════════════
+       SCRIPTS
+  ════════════════════════════════ -->
+  <script src="script.js" defer></script>
+
+</body>
+</html>
